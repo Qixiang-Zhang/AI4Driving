@@ -1,7 +1,17 @@
 # <img src="./AI4Driving-Logo.png" width="64" height="64" align="middle" alt=""> AI4Driving
 
-**自动驾驶论文导读与视频解读**  
-Research notes and short videos on autonomous driving.
+**自动驾驶与车辆控制 · 论文导读 · 征稿速递 · 视频解读**  
+Research notes, calls for papers and short videos on autonomous driving and vehicle control.
+
+## 002　自动驾驶与车辆控制特刊推荐
+
+征稿速递 · 截稿日期 2027.02.15—2027.04.30
+
+[![2027年自动驾驶与车辆控制特刊征稿](./002-cover.png)](./002.md)
+
+按截稿时间整理九项特刊征稿，涵盖自动驾驶安全、多车协作、交通物流调度和城市交通数据等方向。每项列出征集方向、投稿要求、评审节点、客座编辑与官方征稿链接。
+
+**[阅读第 002 期 →](./002.md)**　·　[短视频 · 1分40秒](./002-video.mp4)　·　[公众号排版稿](./002.html)
 
 ## 001　为什么自动驾驶换座城还要重新验证？
 
