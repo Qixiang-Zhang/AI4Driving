@@ -3,6 +3,16 @@
 **自动驾驶与车辆控制 · 论文导读 · 征稿速递 · 视频解读**  
 Research notes, calls for papers and short videos on autonomous driving and vehicle control.
 
+## 003　端到端自动驾驶，为什么还要研究车辆控制？
+
+论文导读 · DIVA · [公众号原文](https://mp.weixin.qq.com/s/GCiSgRLZZDe-wcsgOGElCA) · [论文原文 · arXiv v1](https://arxiv.org/abs/2610.18167v1)
+
+[![端到端自动驾驶，为什么还要研究车辆控制？](./003-cover.png)](./003.md)
+
+规划器给出了过弯路线，车该什么时候打方向、什么时候减速？DIVA 把车辆对控制指令的响应纳入训练。在使用同一规划器的闭环仿真中，换用 DIVA 控制器后，制动切换从每分钟 42.8 次降至 15.4 次。
+
+**[阅读第 003 期 →](./003.md)**　·　[短视频 · 2分01秒](./003-video.mp4)
+
 ## 002　自动驾驶与车辆控制特刊推荐
 
 征稿速递 · 截稿日期 2027.02.15—2027.04.30
