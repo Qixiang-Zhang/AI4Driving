@@ -3,6 +3,16 @@
 **自动驾驶与车辆控制 · 论文导读 · 征稿速递 · 视频解读**  
 Research notes, calls for papers and short videos on autonomous driving and vehicle control.
 
+## 004　2026自动驾驶与车辆控制：11刊高被引论文
+
+年度盘点 · 11 本期刊 · 11 篇原创研究 · [公众号原文](https://mp.weixin.qq.com/s/S-OzZTh6tRAUh1VHC5WK6w)
+
+[![2026 年自动驾驶与车辆控制，11 刊高被引论文](./004-cover.png)](./004.md)
+
+前方大车挡住视线，路侧摄像头能帮上什么忙？如果通信也中断了呢？从这个路口出发，读懂 11 篇论文关注的五个问题，涵盖仿真测试、车路协同、安全控制、轨迹跟踪与整车能量管理。
+
+**[阅读第 004 期 →](./004.md)**　·　[短视频 · 2分10秒](./004-video.mp4)
+
 ## 003　端到端自动驾驶，为什么还要研究车辆控制？
 
 论文导读 · DIVA · [公众号原文](https://mp.weixin.qq.com/s/GCiSgRLZZDe-wcsgOGElCA) · [论文原文 · arXiv v1](https://arxiv.org/abs/2610.18167v1)
